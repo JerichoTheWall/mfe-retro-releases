@@ -1,0 +1,9 @@
+{
+  "format": "MFE",
+  "version": 1,
+  "id": "mfe.eachstep",
+  "title": "Each Step",
+  "author": "MFE Studio",
+  "description": "1v1 fighting game with story triggers. Move, jump, attack, block, specials. Defeat the opponent.",
+  "runtime": "web-arcade-v1"
+}
