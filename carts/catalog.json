@@ -7,9 +7,9 @@
       "title": "Rift",
       "subtitle": "Rooftop rounds under a torn sky",
       "author": "MFE Studio",
-      "description": "A 3D one-on-one fighter on a rain-slick rooftop. Punch, kick, throw and break throws, block high and low, chain combos, launch and wall-splat, and spend your meter on a Rift Break. Fight the CPU at three levels, or a friend with two controllers.",
-      "release": "1.0.0",
-      "build": 1,
+      "description": "A 3D fighter in the spirit of the first 3D arcade fighters. Every fighter breaks a rule: Vale fights mantis style at double speed, Brask hits twice as hard and armors through his openers, and Treds of The Outside Village brings a rifle and a 30-round magazine. Strings, stances, parries, throws and supers; climb the rice terraces in Arcade, or fight a friend.",
+      "release": "1.1.0",
+      "build": 2,
       "rating": "13+",
       "players": {
         "max": 2,
@@ -18,8 +18,8 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 175120,
-      "sha256": "e0057d3ac7cae909fef3ed381f9f477005936da41442ecdbe3ba03350cdf66ba"
+      "size": 215037,
+      "sha256": "e09fb4ea90f114b667f1e33c2b2500dfb727e3af636971d3c8f35ea809e2b26e"
     }
   ]
 }
