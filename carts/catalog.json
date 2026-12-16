@@ -8,8 +8,8 @@
       "subtitle": "Rooftop rounds under a torn sky",
       "author": "MFE Studio",
       "description": "A 3D fighter in the spirit of the first 3D arcade fighters. Every fighter breaks a rule: Vale fights mantis style at double speed, Brask hits twice as hard and armors through his openers, and Treds of The Outside Village brings a rifle and a 30-round magazine. Strings, stances, parries, throws and supers; climb the rice terraces in Arcade, or fight a friend.",
-      "release": "1.1.0",
-      "build": 2,
+      "release": "1.2.0",
+      "build": 3,
       "rating": "13+",
       "players": {
         "max": 2,
@@ -18,8 +18,8 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 215037,
-      "sha256": "e09fb4ea90f114b667f1e33c2b2500dfb727e3af636971d3c8f35ea809e2b26e"
+      "size": 232217,
+      "sha256": "c2d702bb384b29ec837c23e4cf7e32f40f5b8863295cf4d51e0cc21c1cd14a7d"
     }
   ]
 }
