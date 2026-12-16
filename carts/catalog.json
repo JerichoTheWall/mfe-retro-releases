@@ -1,0 +1,25 @@
+{
+  "format": "MFE-CATALOG",
+  "version": 1,
+  "carts": [
+    {
+      "id": "studio.mfe.rift",
+      "title": "Rift",
+      "subtitle": "Rooftop rounds under a torn sky",
+      "author": "MFE Studio",
+      "description": "A 3D one-on-one fighter on a rain-slick rooftop. Punch, kick, throw and break throws, block high and low, chain combos, launch and wall-splat, and spend your meter on a Rift Break. Fight the CPU at three levels, or a friend with two controllers.",
+      "release": "1.0.0",
+      "build": 1,
+      "rating": "13+",
+      "players": {
+        "max": 2,
+        "min": 1
+      },
+      "accent": "#2fb8a6",
+      "signer": "mfe-studio",
+      "file": "rift.mfe",
+      "size": 175120,
+      "sha256": "e0057d3ac7cae909fef3ed381f9f477005936da41442ecdbe3ba03350cdf66ba"
+    }
+  ]
+}
