@@ -3,6 +3,25 @@
   "version": 1,
   "carts": [
     {
+      "id": "studio.mfe.chess-quest",
+      "title": "Chess Quest",
+      "subtitle": "Four heroes, one power each",
+      "author": "MFE Studio",
+      "description": "Chess at the estate's table, with every rule of the game and one twist: each hero brings a single power. Zero takes a move back, Hauser compels an enemy piece, Vale seals a square and Brask holds the enemy queen. Climb the Quest against the other heroes, play the CPU at four levels, or pass the device to a friend. Touch or pad.",
+      "release": "1.0.0",
+      "build": 2,
+      "rating": "E",
+      "players": {
+        "max": 2,
+        "min": 1
+      },
+      "accent": "#c6a15a",
+      "signer": "mfe-studio",
+      "file": "chess-quest.mfe",
+      "size": 182859,
+      "sha256": "3e3f167d675e7dd8febba022d6770af731064dbf86bc211312baeac3cc77f0ac"
+    },
+    {
       "id": "studio.mfe.rift",
       "title": "Rift",
       "subtitle": "Rooftop rounds under a torn sky",
@@ -19,7 +38,7 @@
       "signer": "mfe-studio",
       "file": "rift.mfe",
       "size": 232217,
-      "sha256": "c2d702bb384b29ec837c23e4cf7e32f40f5b8863295cf4d51e0cc21c1cd14a7d"
+      "sha256": "facde6bc2db6abcff40469d4ff61918351829cd9dd195e80eb392b6058ced9c3"
     }
   ]
 }
