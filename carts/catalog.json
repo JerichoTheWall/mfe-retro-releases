@@ -3,23 +3,42 @@
   "version": 1,
   "carts": [
     {
+      "id": "studio.mfe.ayjay",
+      "title": "AyJay",
+      "subtitle": "Sun-gems over the City of Jericho",
+      "author": "MFE Studio",
+      "description": "A 3D collectathon across the sunlit City of Jericho. AyJay the lion cub runs sandstone plazas, pounces and glides between rooftops, and charges clay jars for scattered gems. Gather sun-gems and brass lanterns, then reach the Sun Gate. Keyboard, pad or touch.",
+      "release": "1.0.0",
+      "build": 1,
+      "rating": "E",
+      "players": {
+        "max": 1,
+        "min": 1
+      },
+      "accent": "#c4783a",
+      "signer": "mfe-studio",
+      "file": "ayjay.mfe",
+      "size": 1702675,
+      "sha256": "61e195f139beb9d874b4153ecf7cb5c92e38ce1270a075fffa23ab2691771b80"
+    },
+    {
       "id": "studio.mfe.chess-quest",
       "title": "Chess Quest",
-      "subtitle": "Four heroes, one power each",
+      "subtitle": "Four heroes, and one power each",
       "author": "MFE Studio",
-      "description": "Chess at the estate's table, with every rule of the game and one twist: each hero brings a single power. Zero takes a move back, Hauser compels an enemy piece, Vale seals a square and Brask holds the enemy queen. Climb the Quest against the other heroes, play the CPU at four levels, or pass the device to a friend. Touch or pad.",
-      "release": "1.0.0",
-      "build": 2,
+      "description": "Chess on the baize, with every rule of the game and one twist: each hero brings a single power. Zero takes a move back, Hauser compels an enemy piece, Vale seals a square and Brask holds the enemy queen. Play the Quest's four rounds, the CPU at four levels, or a friend on the same device, to a club bass line. Touch or pad.",
+      "release": "1.1.0",
+      "build": 3,
       "rating": "E",
       "players": {
         "max": 2,
         "min": 1
       },
-      "accent": "#c6a15a",
+      "accent": "#1f4a36",
       "signer": "mfe-studio",
       "file": "chess-quest.mfe",
-      "size": 182859,
-      "sha256": "3e3f167d675e7dd8febba022d6770af731064dbf86bc211312baeac3cc77f0ac"
+      "size": 198125,
+      "sha256": "44cf3904b44f2e5e994ffb0e963fd4bfc837038704863fdd5591b9d20ffc3aa6"
     },
     {
       "id": "studio.mfe.rift",
@@ -37,8 +56,8 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 232217,
-      "sha256": "facde6bc2db6abcff40469d4ff61918351829cd9dd195e80eb392b6058ced9c3"
+      "size": 295985,
+      "sha256": "f2750eb537ba320e74b8b6dd15176ad4f30db2e98a37645f1b9d2cca7da762e4"
     }
   ]
 }
