@@ -5,11 +5,11 @@
     {
       "id": "studio.mfe.ayjay",
       "title": "AyJay",
-      "subtitle": "Sun-gems over the City of Jericho",
+      "subtitle": "Seven days outside the walls of Jericho",
       "author": "MFE Studio",
-      "description": "A 3D collectathon across the sunlit City of Jericho. AyJay the lion cub runs sandstone plazas, pounces and glides between rooftops, and charges clay jars for scattered gems. Gather sun-gems and brass lanterns, then reach the Sun Gate. Keyboard, pad or touch.",
-      "release": "1.0.0",
-      "build": 1,
+      "description": "A 3D platformer in the hills outside Jericho. AyJay the lion cub's little sister is lost. For seven days he runs, pounces and glides through the valley, collects his coins and follows her tracks, while far off, men march around the city and blow rams' horns. On the seventh day, he goes into the jackals' hollow to bring her home. Keyboard, pad or touch.",
+      "release": "2.1.0",
+      "build": 3,
       "rating": "E",
       "players": {
         "max": 1,
@@ -18,17 +18,17 @@
       "accent": "#c4783a",
       "signer": "mfe-studio",
       "file": "ayjay.mfe",
-      "size": 1702675,
-      "sha256": "61e195f139beb9d874b4153ecf7cb5c92e38ce1270a075fffa23ab2691771b80"
+      "size": 1712189,
+      "sha256": "c82e4bac0f0c89d6ef3942e9fa745fcbd5d2f7a91ab3b1e3ec67f5f4d49668d9"
     },
     {
       "id": "studio.mfe.chess-quest",
       "title": "Chess Quest",
-      "subtitle": "Four heroes, and one power each",
+      "subtitle": "Four conversations across the board",
       "author": "MFE Studio",
-      "description": "Chess on the baize, with every rule of the game and one twist: each hero brings a single power. Zero takes a move back, Hauser compels an enemy piece, Vale seals a square and Brask holds the enemy queen. Play the Quest's four rounds, the CPU at four levels, or a friend on the same device, to a club bass line. Touch or pad.",
-      "release": "1.1.0",
-      "build": 3,
+      "description": "Chess on a lacquered parlour board. In the Quest you play as yourself against each hero in turn, and they talk as the game goes about what they believe. Win, and hear how it ends. Free Play and Two Players keep the heroes' powers: Take Back, Compel, Seal and Hold. Touch or pad.",
+      "release": "2.0.0",
+      "build": 4,
       "rating": "E",
       "players": {
         "max": 2,
@@ -37,17 +37,36 @@
       "accent": "#1f4a36",
       "signer": "mfe-studio",
       "file": "chess-quest.mfe",
-      "size": 198125,
-      "sha256": "44cf3904b44f2e5e994ffb0e963fd4bfc837038704863fdd5591b9d20ffc3aa6"
+      "size": 206066,
+      "sha256": "02eaafdc77298840727b2d8a78611744255b29f0a92bd3f64a587d58f8cdbb0f"
+    },
+    {
+      "id": "studio.mfe.lastwish",
+      "title": "Last Wish",
+      "subtitle": "The Outside Village",
+      "author": "MFE Studio",
+      "description": "Chapter One: The Cage. First person, on an island nobody can find on a map. Man wakes in an oak-beam cage with Johnny Eltegato and LeiRu. Talk by day; at night break out with fists, a riot gun, Marrow reading minds, and your cage-mates. Nobody dies: guards are knocked out, pinned or held. Conversations happen over the world as it moves.",
+      "release": "1.0.0",
+      "build": 1,
+      "rating": "13+",
+      "players": {
+        "max": 1,
+        "min": 1
+      },
+      "accent": "#e8a868",
+      "signer": "mfe-studio",
+      "file": "lastwish.mfe",
+      "size": 167306,
+      "sha256": "8fb02500d30692c984ee1a6ca73d869dcaf22643f13c2558a89ba29231394cd4"
     },
     {
       "id": "studio.mfe.rift",
       "title": "Rift",
-      "subtitle": "Rooftop rounds under a torn sky",
+      "subtitle": "Called to fight what can't be seen",
       "author": "MFE Studio",
-      "description": "A 3D fighter in the spirit of the first 3D arcade fighters. Every fighter breaks a rule: Vale fights mantis style at double speed, Brask hits twice as hard and armors through his openers, and Treds of The Outside Village brings a rifle and a 30-round magazine. Strings, stances, parries, throws and supers; climb the rice terraces in Arcade, or fight a friend.",
-      "release": "1.2.0",
-      "build": 3,
+      "description": "A 3D fighter on an early-90s arcade screen. In Called, your heroes cast out unclean spirits across three stages, alone or two players taking turns on one device. Every fighter breaks a rule: Vale fights at double speed, Brask hits twice as hard, Treds brings a rifle. Strings, parries, throws and supers. Sparring and Practice for friends.",
+      "release": "2.0.0",
+      "build": 4,
       "rating": "13+",
       "players": {
         "max": 2,
@@ -56,8 +75,8 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 295985,
-      "sha256": "f2750eb537ba320e74b8b6dd15176ad4f30db2e98a37645f1b9d2cca7da762e4"
+      "size": 300221,
+      "sha256": "9c019ba0d1a3d881983d106bb9e956782041f18479572a5debf0c82d7a7815aa"
     }
   ]
 }
