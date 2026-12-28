@@ -18,8 +18,8 @@
       "accent": "#c4783a",
       "signer": "mfe-studio",
       "file": "ayjay.mfe",
-      "size": 1712189,
-      "sha256": "c82e4bac0f0c89d6ef3942e9fa745fcbd5d2f7a91ab3b1e3ec67f5f4d49668d9"
+      "size": 1712191,
+      "sha256": "bf2526b1429ba66b53472f89b42836a473fca678a94cab9538bdfdeadd53ee5d"
     },
     {
       "id": "studio.mfe.chess-quest",
@@ -37,8 +37,8 @@
       "accent": "#1f4a36",
       "signer": "mfe-studio",
       "file": "chess-quest.mfe",
-      "size": 206066,
-      "sha256": "02eaafdc77298840727b2d8a78611744255b29f0a92bd3f64a587d58f8cdbb0f"
+      "size": 206067,
+      "sha256": "90764b1a4dc8a455ff26adeb4a566dc25f6836eb83b64ae46f5f3b2730212080"
     },
     {
       "id": "studio.mfe.lastwish",
@@ -57,16 +57,16 @@
       "signer": "mfe-studio",
       "file": "lastwish.mfe",
       "size": 167306,
-      "sha256": "8fb02500d30692c984ee1a6ca73d869dcaf22643f13c2558a89ba29231394cd4"
+      "sha256": "fe61ef17ff29e3d9711d51610e7c0520a44aaad9608d5226c228b58cb339ea78"
     },
     {
       "id": "studio.mfe.rift",
       "title": "Rift",
       "subtitle": "Called to fight what can't be seen",
       "author": "MFE Studio",
-      "description": "A 3D fighter on an early-90s arcade screen. In Called, your heroes cast out unclean spirits across three stages, alone or two players taking turns on one device. Every fighter breaks a rule: Vale fights at double speed, Brask hits twice as hard, Treds brings a rifle. Strings, parries, throws and supers. Sparring and Practice for friends.",
-      "release": "2.0.0",
-      "build": 4,
+      "description": "A 3D fighter on an early-90s arcade screen. In Called, your heroes cast out unclean spirits across three stages and talk between them, alone or two players on one device. Every fighter breaks a rule: Vale fights at double speed, Brask hits twice as hard, Treds brings a rifle, Man & Marrow are two brothers fighting as one. Strings, parries, throws and supers. Sparring and Practice for friends.",
+      "release": "2.2.0",
+      "build": 6,
       "rating": "13+",
       "players": {
         "max": 2,
@@ -75,8 +75,8 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 300221,
-      "sha256": "9c019ba0d1a3d881983d106bb9e956782041f18479572a5debf0c82d7a7815aa"
+      "size": 328611,
+      "sha256": "c132e545e9a6a0e2766934338f806b5d398908b9e17789cebe9a8e2c8f1fd990"
     }
   ]
 }
