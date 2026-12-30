@@ -7,9 +7,9 @@
       "title": "AyJay",
       "subtitle": "Seven days outside the walls of Jericho",
       "author": "MFE Studio",
-      "description": "A 3D platformer in the hills outside Jericho. AyJay the lion cub's little sister is lost. For seven days he runs, pounces and glides through the valley, collects his coins and follows her tracks, while far off, men march around the city and blow rams' horns. On the seventh day, he goes into the jackals' hollow to bring her home. Keyboard, pad or touch.",
-      "release": "2.1.0",
-      "build": 3,
+      "description": "A 3D platformer in the hills outside Jericho. AyJay the lion cub's little sister is lost. For seven days he follows her tracks through one valley, in sun, wind, rain and moonlight, past scorpions, a hawk and the jackals who have her, while far off, men march around the city and blow rams' horns. Coins buy help from an old tortoise at night. Keyboard, pad or touch.",
+      "release": "3.0.0",
+      "build": 4,
       "rating": "E",
       "players": {
         "max": 1,
@@ -18,17 +18,18 @@
       "accent": "#c4783a",
       "signer": "mfe-studio",
       "file": "ayjay.mfe",
-      "size": 1712191,
-      "sha256": "bf2526b1429ba66b53472f89b42836a473fca678a94cab9538bdfdeadd53ee5d"
+      "size": 1735971,
+      "sha256": "20d8df6fee6d30c4d1a6647f7b3a16709bd6efbdb5f820873831286abaeb930a",
+      "app": "1.5.0"
     },
     {
       "id": "studio.mfe.chess-quest",
       "title": "Chess Quest",
-      "subtitle": "Four conversations across the board",
+      "subtitle": "Six debates across the board",
       "author": "MFE Studio",
-      "description": "Chess on a lacquered parlour board. In the Quest you play as yourself against each hero in turn, and they talk as the game goes about what they believe. Win, and hear how it ends. Free Play and Two Players keep the heroes' powers: Take Back, Compel, Seal and Hold. Touch or pad.",
-      "release": "2.0.0",
-      "build": 4,
+      "description": "Chess, and a debate that follows your moves. In the Quest you sit down with six people who don't believe what you do: an atheist, an agnostic, a skeptic and more. Fall behind and they make their best points. Win ground back and you answer with evidence. Free Play and Two Players add one power each. Touch or pad.",
+      "release": "2.2.0",
+      "build": 6,
       "rating": "E",
       "players": {
         "max": 2,
@@ -37,17 +38,18 @@
       "accent": "#1f4a36",
       "signer": "mfe-studio",
       "file": "chess-quest.mfe",
-      "size": 206067,
-      "sha256": "90764b1a4dc8a455ff26adeb4a566dc25f6836eb83b64ae46f5f3b2730212080"
+      "size": 218480,
+      "sha256": "b2878dac06efeaf9d8b89d12fced1bcedb852e80fd0104bc8c6f0672d5437f54",
+      "app": "1.5.0"
     },
     {
       "id": "studio.mfe.lastwish",
       "title": "Last Wish",
       "subtitle": "The Outside Village",
       "author": "MFE Studio",
-      "description": "Chapter One: The Cage. First person, on an island nobody can find on a map. Man wakes in an oak-beam cage with Johnny Eltegato and LeiRu. Talk by day; at night break out with fists, a riot gun, Marrow reading minds, and your cage-mates. Nobody dies: guards are knocked out, pinned or held. Conversations happen over the world as it moves.",
-      "release": "1.0.0",
-      "build": 1,
+      "description": "Two chapters, first person. The Cage: break out of Dr. Kepser's compound with Johnny Eltegato and LeiRu. The Road: three days on foot to the harbor, with robbers in the way and friends who fight beside you. Shoot, block and dodge, or stop time and tell a friend what to do. There are people lying in the road. Stop for them, or walk past. Nobody dies.",
+      "release": "2.0.0",
+      "build": 3,
       "rating": "13+",
       "players": {
         "max": 1,
@@ -56,8 +58,9 @@
       "accent": "#e8a868",
       "signer": "mfe-studio",
       "file": "lastwish.mfe",
-      "size": 167306,
-      "sha256": "fe61ef17ff29e3d9711d51610e7c0520a44aaad9608d5226c228b58cb339ea78"
+      "size": 460089,
+      "sha256": "9867600dece780e006c079c5daa6c0f9b3c19471e1455dc8839d272fc9fcfd6b",
+      "app": "1.5.0"
     },
     {
       "id": "studio.mfe.rift",
@@ -65,8 +68,8 @@
       "subtitle": "Called to fight what can't be seen",
       "author": "MFE Studio",
       "description": "A 3D fighter on an early-90s arcade screen. In Called, your heroes cast out unclean spirits across three stages and talk between them, alone or two players on one device. Every fighter breaks a rule: Vale fights at double speed, Brask hits twice as hard, Treds brings a rifle, Man & Marrow are two brothers fighting as one. Strings, parries, throws and supers. Sparring and Practice for friends.",
-      "release": "2.2.0",
-      "build": 6,
+      "release": "2.2.1",
+      "build": 7,
       "rating": "13+",
       "players": {
         "max": 2,
@@ -75,8 +78,9 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 328611,
-      "sha256": "c132e545e9a6a0e2766934338f806b5d398908b9e17789cebe9a8e2c8f1fd990"
+      "size": 328622,
+      "sha256": "baa9c4ac9289e30af6332a03bf802300c6767994ff4dd9dd4d2c8990d0cd4d6e",
+      "app": "1.5.0"
     }
   ]
 }
