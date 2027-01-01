@@ -8,8 +8,8 @@
       "subtitle": "Seven days outside the walls of Jericho",
       "author": "MFE Studio",
       "description": "A 3D platformer in the hills outside Jericho. AyJay the lion cub's little sister is lost. For seven days he follows her tracks through one valley, in sun, wind, rain and moonlight, past scorpions, a hawk and the jackals who have her, while far off, men march around the city and blow rams' horns. Coins buy help from an old tortoise at night. Keyboard, pad or touch.",
-      "release": "3.0.0",
-      "build": 4,
+      "release": "3.0.1",
+      "build": 5,
       "rating": "E",
       "players": {
         "max": 1,
@@ -19,8 +19,8 @@
       "signer": "mfe-studio",
       "file": "ayjay.mfe",
       "size": 1735971,
-      "sha256": "20d8df6fee6d30c4d1a6647f7b3a16709bd6efbdb5f820873831286abaeb930a",
-      "app": "1.5.0"
+      "sha256": "2e0e4e41454352b46a54b190977d6e5c6adaf3f5a70c852a9e4ccbd5d7ae0bd9",
+      "app": "1.5.1"
     },
     {
       "id": "studio.mfe.chess-quest",
@@ -28,8 +28,8 @@
       "subtitle": "Six debates across the board",
       "author": "MFE Studio",
       "description": "Chess, and a debate that follows your moves. In the Quest you sit down with six people who don't believe what you do: an atheist, an agnostic, a skeptic and more. Fall behind and they make their best points. Win ground back and you answer with evidence. Free Play and Two Players add one power each. Touch or pad.",
-      "release": "2.2.0",
-      "build": 6,
+      "release": "2.2.1",
+      "build": 7,
       "rating": "E",
       "players": {
         "max": 2,
@@ -38,9 +38,29 @@
       "accent": "#1f4a36",
       "signer": "mfe-studio",
       "file": "chess-quest.mfe",
-      "size": 218480,
-      "sha256": "b2878dac06efeaf9d8b89d12fced1bcedb852e80fd0104bc8c6f0672d5437f54",
-      "app": "1.5.0"
+      "size": 218564,
+      "sha256": "60f030c36504df18fca129d2c95e43ef8fc91954fbcd360b957b3dd48a6753e3",
+      "app": "1.5.1"
+    },
+    {
+      "id": "studio.mfe.followers",
+      "title": "Get These Followers",
+      "subtitle": "Albuquerque · test build",
+      "author": "MFE Studio",
+      "description": "Walk one night down Central Avenue and talk with the people on it about life, and about God. Listen first. Answer their questions honestly, look things up when you don't know, and let people go when they want to go. At sunrise the church doors are open. A test build of the remaster's first block: words marked DRAFT are not final.",
+      "release": "0.1.2",
+      "build": 3,
+      "rating": "13+",
+      "players": {
+        "max": 1,
+        "min": 1
+      },
+      "accent": "#e2a04a",
+      "signer": "mfe-studio",
+      "file": "followers.mfe",
+      "size": 36803396,
+      "sha256": "8e81112ebc81577139c5dec7537aa8e981a9bf0f338dae3b14c75dfba500065c",
+      "app": "1.5.1"
     },
     {
       "id": "studio.mfe.lastwish",
@@ -58,9 +78,9 @@
       "accent": "#e8a868",
       "signer": "mfe-studio",
       "file": "lastwish.mfe",
-      "size": 460089,
-      "sha256": "9867600dece780e006c079c5daa6c0f9b3c19471e1455dc8839d272fc9fcfd6b",
-      "app": "1.5.0"
+      "size": 460090,
+      "sha256": "dfa708c43d7cbc83b2a9951688ef720e554beb97303297657ff948b74ae327eb",
+      "app": "1.5.1"
     },
     {
       "id": "studio.mfe.rift",
@@ -78,9 +98,9 @@
       "accent": "#2fb8a6",
       "signer": "mfe-studio",
       "file": "rift.mfe",
-      "size": 328622,
-      "sha256": "baa9c4ac9289e30af6332a03bf802300c6767994ff4dd9dd4d2c8990d0cd4d6e",
-      "app": "1.5.0"
+      "size": 328621,
+      "sha256": "77ae4bf08ee8aa8a9238aa1af75721f759b55260af5b923bc7bca451944bf0a8",
+      "app": "1.5.1"
     }
   ]
 }
